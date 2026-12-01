@@ -58,7 +58,6 @@ libsecret-common \
 gnome-keyring \
 desktop-file-utils \
 xvfb \
-plantuml \
 docker.io \
 snapd \
 libfreetype6-dev \
@@ -72,7 +71,8 @@ zlib1g-dev \
 libfuse2 \
 strace \
 inkscape \
-podman
+podman \
+default-jre-headless
 
 wget https://github.com/jgraph/drawio-desktop/releases/download/v29.6.1/drawio-amd64-29.6.1.deb
 sudo apt install ./drawio-amd64-29.6.1.deb
@@ -119,7 +119,7 @@ wheel \
 
 #can't use latest pillow due to error with actdiag
 pip install --upgrade \
-sphinx==9.1.0 \
+sphinx \
 sphinx-autobuild \
 sphinx-jinja \
 netaddr \
@@ -148,7 +148,7 @@ sphinxcontrib.seqdiag \
 sphinxcontrib.nwdiag \
 sphinxcontrib.blockdiag \
 sphinxcontrib.actdiag \
-"pillow==9.5.0" \ 
+pillow \ 
 sphinxcontrib-mermaid \
 charset-normalizer \
 github-copilot-sdk \
@@ -156,7 +156,8 @@ furo \
 pipx \
 yamlloader \
 sphinx-needs[plotting] \
-reqif
+reqif \
+furo
 
 pipx ensurepath
 pipx install rst2pdf
