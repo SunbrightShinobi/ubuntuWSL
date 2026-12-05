@@ -79,8 +79,8 @@ sudo apt install latexmk texlive-latex-recommended texlive-latex-extra \
   texlive-fonts-recommended texlive-fonts-extra texlive-xetex \
   texlive-lang-english texlive-science fonts-freefont-otf xindy
 
-wget https://github.com/jgraph/drawio-desktop/releases/download/v29.6.1/drawio-amd64-29.6.1.deb
-sudo apt install ./drawio-amd64-29.6.1.deb
+wget https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-amd64-32.8.0.deb
+sudo apt install ./drawio-amd64-32.8.0.deb
 wget https://api.gitkraken.dev/releases/production/linux/x64/active/gitkraken-amd64.deb
 sudo apt install ./gitkraken-amd64.deb
 code
