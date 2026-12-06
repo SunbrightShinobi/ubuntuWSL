@@ -52,7 +52,7 @@ texlive-latex-extra \
 texlive-font-utils \
 latexmk \
 openssl \
-libicu74 \
+libicu* \
 libkrb5-3 \
 libsecret-common \
 gnome-keyring \
@@ -110,11 +110,11 @@ sudo add-apt-repository ppa:deadsnakes/ppa -y
 sudo apt update
 
 sudo apt update
-sudo apt install python3.12 python3.12-venv python3.12-dev -y
+sudo apt install python3 python3-venv python3-dev -y
 
 cd ~
-python3.12 -m venv sphinx312
-source sphinx312/bin/activate
+python3 -m venv sphinx
+source sphinx/bin/activate
 
 #cant use latest setuptools due to seqdiag
 pip install --upgrade \
@@ -170,7 +170,7 @@ pipx install rst2pdf
 python -c "import charset_normalizer; print(charset_normalizer.__version__)"
 
 export AIOHTTP_NO_EXTENSIONS=1
-echo 'export AIOHTTP_NO_EXTENSIONS=1' >> ~/sphinx311/bin/activate
+echo 'export AIOHTTP_NO_EXTENSIONS=1' >> ~/sphinx/bin/activate
 
 sudo curl -L \
 "http://mirrors.ctan.org/macros/latex/contrib/acrotex.zip" -o /tmp/acrotex.zip
@@ -210,7 +210,7 @@ sudo git config --system lfs.activitytimeout 0
 sudo git config --system credential.helper 'cache --timeout 30000'
 git lfs install
 echo neofetch >> ~/.profile
-echo source ~/sphinx312/bin/activate >> ~/.profile
+echo source ~/sphinx/bin/activate >> ~/.profile
 git config --global user.name $gitUserName
 git config --global user.email $email
 
